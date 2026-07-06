@@ -1,0 +1,7 @@
+name: black_blizzard
+description: Core rule engine skeleton for Black Blizzard.
+version: 0.0.1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+

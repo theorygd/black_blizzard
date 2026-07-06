@@ -1,0 +1,5 @@
+.appdata/
+.localappdata/
+.dart_tool/
+anal_out1.txt
+pubspec.lock
